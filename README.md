@@ -45,3 +45,12 @@ No Python installation required. Just run `StreamVRC.exe`.
 ## Watching with others
 
 Each person runs StreamVRC with the same video file. The URL (`http://127.0.0.1:PORT/filename`) is identical for everyone since it points to their own machine. One person enters the URL in VRChat and playback syncs for the whole instance.
+
+---
+
+## More VR Help & Info
+
+For other VR-related information and help:
+
+- 💬 **Discord:** https://discord.gg/fnZjDyUFWs
+- ▶️ **YouTube:** https://youtube.com/@UbootVRC
